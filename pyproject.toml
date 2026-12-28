@@ -3,18 +3,22 @@ name = "SpeciesNetImageSorter"
 version = "0.2.0"
 description = "To easily identify species on wildlife images and sort them into new folders"
 readme = "README.md"
-requires-python = "==3.13.*"
+requires-python = ">=3.13,<3.14"
 dependencies = [
-    "setuptools==68",
-    "numpy>=1.24.*",
-    "pyinstaller>=6.16.0",
-    "pyqt6>=6.9.1",
+    "setuptools>=68",
+    "numpy>=1.24",
     "speciesnet>=5.0.2",
-    "onnx==1.18.*",
+    "onnx>=1.18",
     "megadetector-utils",
     "streamlit>=1.31.0",
     "pillow>=10.0.0",
     "opencv-python>=4.8.0",
+]
+
+[project.optional-dependencies]
+desktop = [
+    "pyqt6>=6.9.1",
+    "pyinstaller>=6.16.0",
 ]
 
 [dependency-groups]
